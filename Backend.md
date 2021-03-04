@@ -1,0 +1,7 @@
+Welcome to the rentrek wiki!
+
+
+📙 [Resolving a merge conflict using the command line](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line)
+
+User stories : [google doc](https://docs.google.com/spreadsheets/d/1SUKUwDshpqajyGHO6uivs7w9B5FGDzhqgEZO4ja5tWk/edit#gid=0)
+[kitt database schema](https://kitt.lewagon.com/db/27026)
